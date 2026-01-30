@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TableLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    tools:context=".MainActivity">
+
+    <TableRow
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <TextView
+            android:id="@+id/imie"
+            android:layout_column="0"
+            android:text="Podaj swoje imię:"/>
+    <EditText
+        android:id="@+id/odpowiedz"
+        android:layout_width="175dp"
+        android:layout_height="wrap_content"
+        android:layout_column="1"
+        android:hint="Wpisz imie"
+        android:inputType="textAutoCorrect"/>
+    </TableRow>
+    <TableRow
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <Button
+            android:id="@+id/buton1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_column="0"
+            android:onClick="wyslij"
+            android:text="Wyślij"/>
+        <Button
+            android:id="@+id/buton2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_column="1"
+            android:onClick="resetuj"
+            android:text="Resetuj"/>
+    </TableRow>
+    <TableRow
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <TextView
+            android:id="@+id/napis"
+            android:layout_height="match_parent"
+            android:layout_width="match_parent"
+            android:layout_column="0"
+            android:text="Wybierz swój język"/>
+    </TableRow>
+    <TableRow
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <CheckBox
+            android:id="@+id/angielski"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_column="0"
+            android:text="Angielski"/>
+        <CheckBox
+            android:id="@+id/niemiecki"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_column="1"
+            android:text="Niemiecki"/>
+        <CheckBox
+            android:id="@+id/francuski"
+            android:layout_height="match_parent"
+            android:layout_width="match_parent"
+            android:layout_column="2"
+            android:text="Francuski"/>
+    </TableRow>
+
+
+</TableLayout>
